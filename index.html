@@ -6,6 +6,29 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <button onclick="openTab('tab1')">1</button>
+    <button onclick="openTab('tab2')">2</button>
+    <button onclick="openTab('tab3')">3</button>
+    <div id="tab1" class="tab-content" style="display: block;">
+        <p>Здесь может быть любой твой текст для первой страницы.</p>
+    </div>
+
+    <div id="tab2" class="tab-content" style="display: block;">
+        <h2>Заголовок первой вкладки</h2>
+        <p>Здесь может быть любой твой текст для первой страницы.</p>
+    </div>
+
+    <div id="tab3" class="tab-content" style="display: block;">
+        <h2>Заголовок первой вкладки</h2>
+        <p>Здесь может бытьzxcz любой твой текст для первой страницы.</p>
+    </div>
 </body>
 </html>
+ <script>
+         function openTab(tabId) {
+  const contents = document.querySelectorAll('.tab-content');
+  contents.forEach(content => content.style.display = 'none');
+
+  document.getElementById(tabId).style.display = 'block';
+} 
+    </script>
